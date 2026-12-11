@@ -1,0 +1,8 @@
+Lista de Exercícios de Recursividade e Árvores em Python
+
+1. Implemente uma árvore AVL completa com inserção, remoção e rotações automáticas para manter o balanceamento. 
+2. Implemente o problema das N-Rainhas usando recursividade e backtracking para encontrar todas as soluções possíveis.
+3. Implemente uma árvore de expressões que pode avaliar, derivar e simplificar expressões matemáticas. 
+4. Implemente um algoritmo que mescle duas árvores binárias de busca ordenadas em uma única árvore balanceada.
+5. Implemente uma árvore Trie (Prefix Tree) com funcionalidades de inserção, busca, remoção e autocompletar. 
+6. Implemente o algoritmo de Dijkstra usando uma árvore heap binária para encontrar o caminho mais curto em um grafo.
